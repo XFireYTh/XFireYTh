@@ -48,6 +48,7 @@ Student of Universidade de Marília - UNIMAR
 ## Professional Activity
 
 Intern at Universidade de Marília - Unimar
+
 Full-Stack Developer
 
 <img height="50em" src="https://oficial.unimar.br/wp-content/uploads/2022/03/unimar.png">
